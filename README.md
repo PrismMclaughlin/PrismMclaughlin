@@ -1,16 +1,18 @@
-## Hi there 👋
+# Hey, I'm PrismMclaughlin 🎨
 
-<!--
-**PrismMclaughlin/PrismMclaughlin** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Frontend engineer · Collecting side projects
 
-Here are some ideas to get you started:
+**What are you working on right now?**
+Building a local-first app; Exploring open source.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you do?**
+I'm a frontend engineer. Code. Coffee. Repeat. Based in Chennai, India.
+
+**What do you do outside of code?**
+Never far from painting. Always up for a good book recommendation.
+
+**What are you interested in?**
+Mostly Python and databases.
+
+**What do you work with?**
+Perl, Python & FastAPI, TypeScript, Java, SQL.
